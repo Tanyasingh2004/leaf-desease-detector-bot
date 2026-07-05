@@ -1,0 +1,95 @@
+{
+  "Tomato": {
+    "Healthy": {
+      "symptoms": "Leaves are green, no visible spots or discoloration.",
+      "solution": "No treatment required.",
+      "prevention": "Maintain proper watering and nutrition."
+    },
+    "Early Blight": {
+      "symptoms": "Yellowing of lower leaves with dark concentric rings.",
+      "solution": "Apply fungicides such as chlorothalonil or copper-based sprays.",
+      "prevention": "Use crop rotation, remove infected leaves, avoid overhead watering."
+    },
+    "Late Blight": {
+      "symptoms": "Dark, water-soaked lesions on leaves, stems, and fruits.",
+      "solution": "Apply copper-based fungicides, remove and destroy infected plants.",
+      "prevention": "Plant resistant varieties, avoid excessive humidity."
+    },
+    "Leaf Mold": {
+      "symptoms": "Yellow patches on upper leaf surfaces, with fuzzy mold growth underneath.",
+      "solution": "Use fungicides and improve air circulation.",
+      "prevention": "Reduce leaf wetness, space plants properly."
+    },
+    "Septoria Leaf Spot": {
+      "symptoms": "Small, round spots with dark borders on leaves.",
+      "solution": "Apply fungicides containing mancozeb or copper.",
+      "prevention": "Remove plant debris, avoid overhead irrigation."
+    },
+    "Yellow Leaf Curl Virus": {
+      "symptoms": "Stunted growth, upward curling of leaves, yellowing.",
+      "solution": "No cure. Control whitefly vectors and remove infected plants.",
+      "prevention": "Use resistant varieties and insect nets."
+    }
+  },
+  "Potato": {
+    "Healthy": {
+      "symptoms": "Green leaves with no lesions.",
+      "solution": "No treatment required.",
+      "prevention": "Maintain good agronomic practices."
+    },
+    "Early Blight": {
+      "symptoms": "Brown concentric spots on older leaves.",
+      "solution": "Use fungicides like azoxystrobin or mancozeb.",
+      "prevention": "Crop rotation, balanced fertilization."
+    },
+    "Late Blight": {
+      "symptoms": "Dark blotches on leaves, stems, and tubers with white mold growth in humidity.",
+      "solution": "Apply systemic fungicides, destroy infected plants.",
+      "prevention": "Ensure good drainage, use resistant varieties."
+    }
+  },
+  "Corn": {
+    "Healthy": {
+      "symptoms": "Leaves are green with no rust or blight symptoms.",
+      "solution": "No action needed.",
+      "prevention": "Maintain regular crop care."
+    },
+    "Common Rust": {
+      "symptoms": "Reddish-brown pustules on both leaf surfaces.",
+      "solution": "Apply fungicides like propiconazole if severe.",
+      "prevention": "Plant resistant hybrids."
+    },
+    "Northern Leaf Blight": {
+      "symptoms": "Long, gray-green elliptical lesions on leaves.",
+      "solution": "Use fungicides such as mancozeb or triazoles.",
+      "prevention": "Crop rotation and resistant hybrids."
+    },
+    "Gray Leaf Spot": {
+      "symptoms": "Narrow rectangular gray lesions on leaves.",
+      "solution": "Apply fungicides, improve field airflow.",
+      "prevention": "Reduce crop residue, plant resistant varieties."
+    }
+  },
+  "Apple": {
+    "Healthy": {
+      "symptoms": "Green leaves, no spots or lesions.",
+      "solution": "No treatment required.",
+      "prevention": "Regular orchard management."
+    },
+    "Apple Scab": {
+      "symptoms": "Olive-green velvety spots on leaves and fruits.",
+      "solution": "Apply fungicides containing captan or mancozeb.",
+      "prevention": "Remove fallen leaves, plant resistant varieties."
+    },
+    "Black Rot": {
+      "symptoms": "Leaf spots, fruit rot, and limb cankers.",
+      "solution": "Remove infected branches, use fungicides.",
+      "prevention": "Prune trees properly, destroy diseased debris."
+    },
+    "Cedar Apple Rust": {
+      "symptoms": "Orange spots on leaves, yellowing, premature leaf drop.",
+      "solution": "Apply fungicides like myclobutanil.",
+      "prevention": "Remove nearby juniper trees (alternate hosts)."
+    }
+  }
+}
